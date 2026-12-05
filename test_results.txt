@@ -1,0 +1,12 @@
+test_boundaries (__main__.Tests.test_boundaries) ... ok
+test_errors (__main__.Tests.test_errors) ... ok
+test_full_disk (__main__.Tests.test_full_disk) ... ok
+test_inodes_and_growth (__main__.Tests.test_inodes_and_growth) ... ok
+test_lecture (__main__.Tests.test_lecture) ... ok
+test_persistence (__main__.Tests.test_persistence) ... ok
+test_reuse (__main__.Tests.test_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.026s
+
+OK
